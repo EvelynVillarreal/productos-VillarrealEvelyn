@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Gestión de productos</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <main>
+            <section id="login">
+                <h1>Gestión de productos</h1>
+                <h2>Iniciar sesión</h2>
+                <form id="auth">
+                    <label for="user">Usuario</label>
+                    <input id="user" autocomplete="username">
+                    <label for="pass">Contraseña</label>
+                    <input id="pass" type="password" autocomplete="current-password">
+                    <button>Iniciar sesión</button>
+                </form>
+                <p id="login-message" role="alert"></p>
+            </section>
+            <section id="panel" hidden>
+                <header>
+                    <h1>Gestión de productos</h1>
+                    <button id="logout">Cerrar sesión</button>
+                </header><p>Usuario: <strong>admin</strong></p>
+                <form id="entry" novalidate>
+                    <label for="name">Nombre del producto</label>
+                    <input id="name"><label for="amount">Cantidad</label>
+                    <input id="amount" type="number">
+                    <button>Registrar</button>
+                </form><p id="message" role="alert"></p>
+                <nav aria-label="Filtros">
+                    <button data-filter="all" aria-pressed="true">Todos</button>
+                    <button data-filter="initial" aria-pressed="false">Disponibles</button>
+                    <button data-filter="changed" aria-pressed="false">Agotados</button>
+                </nav>
+                <ul aria-label="Registros" id="records"></ul>
+            </section>
+        </main>
+        <script src="app.js"></script>
+    </body>
+    </html>
